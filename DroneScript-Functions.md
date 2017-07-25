@@ -17,3 +17,34 @@ Aircraft will yaw right 90 degrees from the current heading.
 ***
 #### `yaw('left', 180);`
 Aircraft will yaw left 180 degrees from the current heading.
+***
+#### `pitchGimbal(-45);`
+Pitch the gimbal down to -45 degrees. Depending on DJI aircraft this range can be from +30 to -90 degrees.
+***
+#### `takePhoto();`
+Tell the camera to take a photo.
+***
+#### `takePhoto(5, 10);`
+Tell the camera to take 5 photos with a 10 second interval between each photo.
+***
+#### `startVideo();`
+Tell the camera to start recording video indefinitely. Camera will stop recording video when the `stopVideo();` function is reached or when a user presses the video button on their RC.
+***
+#### `startVideo(60);`
+Tell the camera to record 60 seconds of video. After 60 seconds the camera will stop recording.
+***
+#### `stopVideo();`
+Tell the camera to stop recording video.
+***
+#### `land();`
+Tell the aircraft to descend and land at the current location.
+***
+#### `landAtHome();`
+Tell the aircraft to return to the home location and land. The home location is generally recorded at the takeoff location.
+
+
+
+
+
+
+
