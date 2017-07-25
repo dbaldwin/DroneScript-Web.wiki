@@ -10,7 +10,10 @@ Takeoff to 100m AGL.
 Aircraft will change altitude to 50m AGL. This is an absolute value so if your aircraft if flying at 70m AGL it will descend to 50m AGL.
 ***
 #### `flyForward(10);`
-Fly forward 10m from the current position and heading. 
+Fly forward 10m from the current position and heading.
+***
+#### `flyTo(latitude, longitude);`
+Tell the aircraft to fly to the specified latitude and longitude. For example `flyTo(-32.123, -98.456);`.
 ***
 #### `yaw('right', 90);`
 Aircraft will yaw right 90 degrees from the current heading.
