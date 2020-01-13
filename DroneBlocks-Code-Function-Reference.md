@@ -11,3 +11,6 @@ Set the drone's flying speed. The first function parameter is speed and can be a
 #### `flyForward(24, 'in');`
 Command the drone to fly forward. The first function parameter is distance and can be an integer between 20-500 centimeters or 8-196 inches. The second function parameter is units and can either be 'cm/s' or 'in/s'.
 ***
+#### `flyBackward(24, 'cm');`
+#### `flyBackward(24, 'in');`
+Command the drone to fly backward. The first function parameter is distance and can be an integer between 20-500 centimeters or 8-196 inches. The second function parameter is units and can either be 'cm/s' or 'in/s'.
