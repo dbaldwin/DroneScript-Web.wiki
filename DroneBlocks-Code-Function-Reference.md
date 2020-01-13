@@ -3,11 +3,11 @@ The following functions are available to DroneBlocks Code users to create autono
 #### `takeoff();`
 Takeoff with no altitude specified. The aircraft will takeoff to approximately 4-5' AGL.
 ***
-#### `setSpeed(50, 'cm/s');`
+#### `setSpeed(50, 'cm/s');` or 
 Set speed to 50 cm/s. Maximum speed is 100 cm/s.
 ***
 #### `setSpeed(10, 'in/s');`
-Set speed to 10 in/s. Maximum speed is 39 in/s.
+Same as above, but in standard units. Set speed to 10 in/s. Maximum speed is 39 in/s.
 ***
 #### `changeAltitude(50);`
 Aircraft will change altitude to 50m AGL. This is an absolute value so if your aircraft if flying at 70m AGL it will descend to 50m AGL.
