@@ -9,8 +9,24 @@ Set the drone's flying speed. The first function parameter is speed and can be a
 ***
 #### `flyForward(24, 'cm');`
 #### `flyForward(24, 'in');`
-Command the drone to fly forward. The first function parameter is distance and can be an integer between 20-500 centimeters or 8-196 inches. The second function parameter is units and can either be 'cm/s' or 'in/s'.
+Command the drone to fly forward. The first function parameter is distance and can be an integer between 20-500 centimeters or 8-196 inches. The second function parameter is units and can either be 'cm' or 'in'.
 ***
 #### `flyBackward(24, 'cm');`
 #### `flyBackward(24, 'in');`
-Command the drone to fly backward. The first function parameter is distance and can be an integer between 20-500 centimeters or 8-196 inches. The second function parameter is units and can either be 'cm/s' or 'in/s'.
+Command the drone to fly backward. The first function parameter is distance and can be an integer between 20-500 centimeters or 8-196 inches. The second function parameter is units and can either be 'cm' or 'in'.
+***
+#### `flyLeft(24, 'cm');`
+#### `flyLeft(24, 'in');`
+Command the drone to fly left. The first function parameter is distance and can be an integer between 20-500 centimeters or 8-196 inches. The second function parameter is units and can either be 'cm' or 'in'.
+***
+#### `flyRight(24, 'cm');`
+#### `flyRight(24, 'in');`
+Command the drone to fly right. The first function parameter is distance and can be an integer between 20-500 centimeters or 8-196 inches. The second function parameter is units and can either be 'cm' or 'in'.
+***
+#### `flyUp(24, 'cm');`
+#### `flyUp(24, 'in');`
+Command the drone to fly up. The first function parameter is distance and can be an integer between 20-500 centimeters or 8-196 inches. The second function parameter is units and can either be 'cm' or 'in'.
+***
+#### `flyDown(24, 'cm');`
+#### `flyDown(24, 'in');`
+Command the drone to fly down. The first function parameter is distance and can be an integer between 20-500 centimeters or 8-196 inches. The second function parameter is units and can either be 'cm' or 'in'.
