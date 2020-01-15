@@ -30,3 +30,9 @@ Command the drone to fly up. The first function parameter is distance and can be
 #### `flyDown(24, 'cm');`
 #### `flyDown(24, 'in');`
 Command the drone to fly down. The first function parameter is distance and can be an integer between 20-500 centimeters or 8-196 inches. The second function parameter is units and can either be 'cm' or 'in'.
+***
+#### `flyXYZ(24, 24, 24, 'cm');`
+#### `flyXYZ(24, 24, 24, 'in');`
+Command the drone to a X/Y/Z location from the current position. The first function parameter is the X distance, the second parameter is the Y distance, and the third parameter is the Z distance. This function will accept positive and negative integers. 
+
+
