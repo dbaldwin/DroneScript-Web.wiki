@@ -37,5 +37,19 @@ Command the drone to a X/Y/Z location from the current position. The first funct
 ***
 #### `flyCurve(25, 25, 0, 0, 50, 0, 'in');`
 #### `flyCurve(25, 25, 0, 0, 50, 0, 'in');`
+***
+#### `hover(5);`
+***
+#### `yawRight(90);`
+***
+#### `yawLeft(90);`
+***
+#### `flipForward();`
+***
+#### `flipBackward();`
+***
+#### `flipLeft();`
+***
+#### `flipRight();`
 
 
