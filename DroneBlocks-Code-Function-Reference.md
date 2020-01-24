@@ -33,6 +33,9 @@ Command the drone to fly down. The first function parameter is distance and can 
 ***
 #### `flyXYZ(24, 24, 24, 'cm');`
 #### `flyXYZ(24, 24, 24, 'in');`
-Command the drone to a X/Y/Z location from the current position. The first function parameter is the X distance, the second parameter is the Y distance, and the third parameter is the Z distance. This function will accept positive and negative integers. 
+Command the drone to a X/Y/Z location from the current position. The first function parameter is the X distance, the second parameter is the Y distance, and the third parameter is the Z distance. This function will accept positive and negative integers.
+***
+#### `flyCurve(25, 25, 0, 0, 50, 0, 'in');`
+#### `flyCurve(25, 25, 0, 0, 50, 0, 'in');`
 
 
